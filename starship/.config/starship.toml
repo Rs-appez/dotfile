@@ -83,5 +83,6 @@ format = "[🦀 $version]($style) "
 style = "bold red"
 
 [terraform]
-detect_folders = [".terraform", "terraform"]
+detect_extensions = ["tf", "tofu", "tfplan", "tfstate"]
+detect_folders = [".terraform", "terraform", "tofu"]
 format = "[$symbol$workspace]($style) "
